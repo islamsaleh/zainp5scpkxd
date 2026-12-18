@@ -1,0 +1,8 @@
+{
+  "name": "Zain's Science World 3D",
+  "description": "3D Primary 5 Term 1 Science Adventure with Captain Zain & Robo-Faheem — 9 interactive 3D lab stations, 126 quiz battles, match games, and customization shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
